@@ -1,1 +1,0 @@
-https://github.com/leachim6/hello-world.wiki.git
