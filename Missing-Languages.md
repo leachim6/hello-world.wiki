@@ -151,7 +151,6 @@
 - IBM HAScript
 - IBM Informix-4GL
 - IBM RPG
-- J#
 - J++
 - JAL
 - Janus (concurrent constraint programming language)
