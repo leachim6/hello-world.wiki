@@ -110,7 +110,6 @@
 - FOCUS
 - FOIL
 - FORMAC
-- \@Formula
 - Fortress
 - FP
 - Franz Lisp
