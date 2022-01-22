@@ -297,7 +297,6 @@
 - PL/I
 - PL/M
 - PL/P
-- PL/SQL
 - PL360
 - PLANC
 - Plankalkül
