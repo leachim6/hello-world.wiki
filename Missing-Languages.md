@@ -24,6 +24,7 @@
 - AmbientTalk
 - AMPL
 - [And](https://esolangs.org/wiki/And)
+- [Andrei Machine 9000](https://esolangs.org/wiki/Andrei_Machine_9000)
 - Apache Pig latin
 - App Inventor
 - APT
