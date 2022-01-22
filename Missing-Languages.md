@@ -87,7 +87,6 @@
 - Edinburgh IMP
 - ELAN
 - Epigram
-- Easy Programming Language (EPL)
 - Eltron Programming Language (EPL)
 - es
 - Escher
