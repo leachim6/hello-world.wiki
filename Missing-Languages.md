@@ -203,7 +203,6 @@
 - LLL
 - LPS
 - LSE
-- LiveCode
 - Lucid
 - Lustre
 - LYaPAS
@@ -276,7 +275,6 @@
 - ORCA/Modula-2
 - Oriel
 - Orwell
-- Oxygene
 - P
 - P4
 - P"
