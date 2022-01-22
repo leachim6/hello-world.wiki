@@ -263,9 +263,7 @@
 - OBJ2
 - Object Lisp
 - ObjectLOGO
-- Object Pascal
 - Obliq
-- occam
 - occam-π
 - OmniMark
 - Opal
