@@ -306,7 +306,6 @@
 - PortablE
 - ROV-RAY SDL
 - Powerhouse
-- PowerBuilder
 - PPL
 - Prograph
 - PROIV
@@ -315,7 +314,6 @@
 - PROTEL
 - Pro*C
 - Pure
-- Qalb
 - Quantum Computation Language
 - QtScript
 - QPL
