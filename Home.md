@@ -25,7 +25,7 @@ The following languages are yet to be included:
 - AmbientTalk
 - AMPL
 - [Andrei Machine 9000](https://esolangs.org/wiki/Andrei_Machine_9000)
-- Apache Pig latin
+- [Apache Pig latin](https://pig.apache.org/docs/r0.17.0/basic.html)
 - App Inventor
 - APT
 - ARexx
