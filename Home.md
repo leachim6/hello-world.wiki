@@ -19,7 +19,7 @@ The following languages are yet to be included:
 - Aldor
 - Alef
 - ALF
-- ALGOL 58
+- [ALGOL 58](https://en.wikipedia.org/wiki/ALGOL_58)
 - [Alice](https://www.alice.org/)
 - [Alma-0](https://en.wikipedia.org/wiki/Alma-0)
 - [AmbientTalk](https://en.wikipedia.org/wiki/AmbientTalk)
