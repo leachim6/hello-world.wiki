@@ -22,7 +22,7 @@ The following languages are yet to be included:
 - ALGOL 58
 - Alice
 - Alma-0
-- AmbientTalk
+- [AmbientTalk](https://en.wikipedia.org/wiki/AmbientTalk)
 - [AMPL](https://ampl.com/)
 - [Andrei Machine 9000](https://esolangs.org/wiki/Andrei_Machine_9000)
 - [Apache Pig latin](https://pig.apache.org/docs/r0.17.0/basic.html)
