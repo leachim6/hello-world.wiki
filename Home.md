@@ -27,7 +27,7 @@ The following languages are yet to be included:
 - [Andrei Machine 9000](https://esolangs.org/wiki/Andrei_Machine_9000)
 - [Apache Pig latin](https://pig.apache.org/docs/r0.17.0/basic.html)
 - [App Inventor](https://appinventor.mit.edu/)
-- APT
+- [APT](https://en.wikipedia.org/wiki/APT_(programming_language))
 - ARexx
 - Argus
 - Averest
