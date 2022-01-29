@@ -20,7 +20,7 @@ The following languages are yet to be included:
 - Alef
 - ALF
 - ALGOL 58
-- Alice
+- [Alice](https://www.alice.org/)
 - [Alma-0](https://en.wikipedia.org/wiki/Alma-0)
 - [AmbientTalk](https://en.wikipedia.org/wiki/AmbientTalk)
 - [AMPL](https://ampl.com/)
