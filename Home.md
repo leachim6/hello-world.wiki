@@ -21,7 +21,7 @@ The following languages are yet to be included:
 - ALF
 - ALGOL 58
 - Alice
-- Alma-0
+- [Alma-0](https://en.wikipedia.org/wiki/Alma-0)
 - [AmbientTalk](https://en.wikipedia.org/wiki/AmbientTalk)
 - [AMPL](https://ampl.com/)
 - [Andrei Machine 9000](https://esolangs.org/wiki/Andrei_Machine_9000)
