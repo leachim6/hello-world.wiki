@@ -7,7 +7,7 @@ The following languages are yet to be included:
 - A-0 System
 - A+
 - ABC ALGOL (extension of ABC)
-- ACC
+- [ACC](https://en.wikipedia.org/wiki/ACC_(programming_language))
 - Accent
 - ACE DASL
 - Action!
