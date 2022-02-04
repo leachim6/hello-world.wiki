@@ -96,7 +96,7 @@ The following languages are yet to be included:
 - Etoys
 - Euclid
 - Euler
-- EusLisp Robot Programming Language
+- [EusLisp Robot Programming Language](https://en.wikipedia.org/wiki/EusLisp_Robot_Programming_Language)
 - CMS EXEC
 - EXEC 2
 - Executable UML
