@@ -66,7 +66,6 @@ The following languages are yet to be included:
 - COMTRAN
 - Coq
 - CorVision
-- Cryptol
 - Csound
 - Curl
 - Cybil
