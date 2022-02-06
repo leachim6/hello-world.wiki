@@ -389,6 +389,7 @@ The following languages are yet to be included:
 - TECO
 - TELCOMP
 - TIE
+- [tinylisp](https://github.com/dloscutoff/Esolangs/tree/master/tinylisp)
 - TMG
 - Tom
 - Toi
