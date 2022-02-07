@@ -242,7 +242,6 @@ The following languages are yet to be included:
 - NESL
 - Net.Data
 - NetLogo
-- NetRexx
 - NEWP
 - Newspeak
 - Nickle
