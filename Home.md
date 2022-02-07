@@ -243,7 +243,6 @@ The following languages are yet to be included:
 - Net.Data
 - NetLogo
 - NetRexx
-- NewLISP
 - NEWP
 - Newspeak
 - Nial
