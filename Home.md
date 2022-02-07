@@ -433,7 +433,6 @@ The following languages are yet to be included:
 - XSB
 - XSharp
 - Xtend
-- Yorick
 - YQL
 - Yoix
 - YUI
