@@ -245,7 +245,6 @@ The following languages are yet to be included:
 - NetRexx
 - NEWP
 - Newspeak
-- Nial
 - Nickle
 - Nix
 - Not eXactly C
