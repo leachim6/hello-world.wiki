@@ -123,7 +123,6 @@ The following languages are yet to be included:
 - GEORGE
 - GLSL
 - GNU E
-- GNU Guile
 - Go!
 - GOAL
 - Gödel
