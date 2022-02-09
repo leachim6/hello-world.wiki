@@ -80,7 +80,6 @@ The following languages are yet to be included:
 - DRAKON
 - DYNAMO
 - DAX
-- E
 - Ease
 - Easy PL/I
 - EASYTRIEVE PLUS
@@ -88,7 +87,6 @@ The following languages are yet to be included:
 - ELAN
 - Epigram
 - Eltron Programming Language (EPL)
-- es
 - Escher
 - ESPOL
 - Esterel
