@@ -245,7 +245,6 @@ The following languages are yet to be included:
 - Newspeak
 - Nickle
 - Nix
-- Not eXactly C
 - Not Quite C
 - NSIS
 - Nu
