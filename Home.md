@@ -134,7 +134,6 @@ The following languages are yet to be included:
 - HAL/S
 - Halide
 - Hamilton C shell
-- Harbour
 - Hartmann pipelines
 - Hermes
 - High Level Assembly
