@@ -68,7 +68,6 @@ The following languages are yet to be included:
 - Csound
 - Curl
 - Cybil
-- Cyclone
 - Cypher Query Language
 - CEEMAC
 - Darwin
