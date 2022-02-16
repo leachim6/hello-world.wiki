@@ -43,7 +43,6 @@ The following languages are yet to be included:
 - Cecil
 - Cesil
 - Céu
-- CFEngine
 - Cg
 - Charm
 - CHILL
