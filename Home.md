@@ -265,7 +265,6 @@ The following languages are yet to be included:
 - P
 - P4
 - P"
-- ParaSail
 - PARI/GP
 - Pascal Script (not Pascal)
 - PCASTL
