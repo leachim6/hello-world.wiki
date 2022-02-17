@@ -37,7 +37,6 @@ The following languages are yet to be included:
 - Blockly
 - Boomerang
 - Bytebytejump
-- C--
 - C/AL
 - Cayenne
 - Cecil
