@@ -307,7 +307,6 @@ The following languages are yet to be included:
 - .QL
 - R++
 - RAPID
-- Rapira
 - Ratfiv
 - rc
 - Redcode
