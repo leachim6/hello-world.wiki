@@ -165,7 +165,6 @@ The following languages are yet to be included:
 - Kixtart
 - Klerer-May System
 - KIF
-- Kojo
 - KRC
 - KRL
 - KRL (KUKA Robot Language)
@@ -341,7 +340,6 @@ The following languages are yet to be included:
 - SLIP
 - SMALL
 - Strongtalk
-- Snap!
 - SNOBOL
 - Snowball
 - SOL
