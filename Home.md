@@ -265,7 +265,6 @@ The following languages are yet to be included:
 - P"
 - PARI/GP
 - Pascal Script (not Pascal)
-- PCASTL
 - PCF
 - PEARL
 - PDL
