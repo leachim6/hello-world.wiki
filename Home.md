@@ -338,7 +338,6 @@ The following languages are yet to be included:
 - SLIP
 - SMALL
 - Strongtalk
-- SNOBOL
 - Snowball
 - SOL
 - SOPHAEROS
