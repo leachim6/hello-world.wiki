@@ -222,6 +222,7 @@ The following languages are yet to be included:
 - Miranda
 - MIVA Script
 - ML
+- [ModanShogi](http://github.com/yhara/ShogiModan)
 - Modula (Version 1)
 - Mohol
 - Mortran
