@@ -157,7 +157,6 @@ The following languages are yet to be included:
 - Joule
 - JOVIAL
 - Joy
-- JScript
 - JScript .NET
 - Kaleidoscope
 - Karel
