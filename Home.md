@@ -26,6 +26,7 @@ The following languages are yet to be included:
 - [AMPL](https://ampl.com/)
 - [Andrei Machine 9000](https://esolangs.org/wiki/Andrei_Machine_9000)
 - [Apache Pig latin](https://pig.apache.org/docs/r0.17.0/basic.html)
+- [Apache Thrift](https://en.wikipedia.org/wiki/Apache_Thrift/)
 - [APT](https://en.wikipedia.org/wiki/APT_(programming_language))
 - ARexx
 - Argus
