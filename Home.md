@@ -34,7 +34,6 @@ The following languages are yet to be included:
 - Axum
 - Babbage
 - Bertrand
-- [Bhailang](https://bhailang.js.org)
 - BLISS
 - Blockly
 - Boomerang
