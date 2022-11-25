@@ -105,7 +105,7 @@ The following languages are yet to be included:
 - FLOW-MATIC
 - FOCUS
 - FOIL
-- [Folders](https://github.com/rottytooth/Folders/issues)
+- [Folders](https://github.com/SinaKhalili/Folders.py)
 - FORMAC
 - Fortress
 - FP
