@@ -37,6 +37,7 @@ The following languages are yet to be included:
 - BLISS
 - Blockly
 - Boomerang
+- [Bosque Language](https://github.com/microsoft/BosqueLanguage/tree/LearnBosqueProgramming)
 - Bytebytejump
 - C/AL
 - Cayenne
