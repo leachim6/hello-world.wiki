@@ -262,6 +262,7 @@ The following languages are yet to be included:
 - OpenVera
 - OPS5
 - OptimJ
+- [Orca](https://github.com/hundredrabbits/Orca)
 - ORCA/Modula-2
 - Oriel
 - Orwell
