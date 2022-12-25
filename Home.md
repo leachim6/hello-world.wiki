@@ -395,6 +395,7 @@ The following languages are yet to be included:
 - UCSD Pascal
 - Umple
 - Uniface
+- [Unit](https://github.com/samuelmtimbo/unit)
 - [Unison](https://github.com/unisonweb/unison)
 - UNITY
 - Unreadable
