@@ -37,7 +37,7 @@ The following languages are yet to be included:
 - BLISS
 - Blockly
 - Boomerang
-- [Bosque Language](https://github.com/microsoft/BosqueLanguage/tree/LearnBosqueProgramming)
+- [Bosque Language](https://github.com/microsoft/BosqueLanguage)
 - Bytebytejump
 - C/AL
 - Cayenne
@@ -93,6 +93,7 @@ The following languages are yet to be included:
 - Euclid
 - Euler
 - [EusLisp Robot Programming Language](https://en.wikipedia.org/wiki/EusLisp_Robot_Programming_Language)
+- [Eve](https://github.com/witheve/Eve)
 - CMS EXEC
 - EXEC 2
 - Executable UML
