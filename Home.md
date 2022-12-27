@@ -84,6 +84,7 @@ The following languages are yet to be included:
 - EASYTRIEVE PLUS
 - Edinburgh IMP
 - ELAN
+- [ELENA](https://github.com/ELENA-LANG/elena-lang)
 - Epigram
 - Eltron Programming Language (EPL)
 - Escher
