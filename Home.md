@@ -375,6 +375,7 @@ The following languages are yet to be included:
 - TACPOL
 - TADS
 - TAL
+- [Tampio](https://github.com/fergusq/tampio)
 - Tea
 - TECO
 - TELCOMP
