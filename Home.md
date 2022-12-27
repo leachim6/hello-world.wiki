@@ -100,6 +100,7 @@ The following languages are yet to be included:
 - Ezhil
 - Faust
 - FFP
+- [Fika](https://github.com/fika-lang/fika)
 - FL
 - Flavors
 - Flex
