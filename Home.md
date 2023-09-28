@@ -146,6 +146,7 @@ The following languages are yet to be included:
 - Hope
 - Hugo
 - Hume
+- Hexagon
 - IBM Basic assembly language
 - IBM HAScript
 - IBM Informix-4GL
